@@ -19,7 +19,6 @@ dependencies = [
  "testkit",
  "thiserror 2.0.21",
  "tokio",
- "tracing",
  "tracing-subscriber",
  "weebo-kit-adapters",
  "weebo-kit-api",
@@ -36,12 +35,10 @@ dependencies = [
  "domain",
  "kube",
  "reqwest",
- "serde",
  "serde_json",
  "tokio",
  "vaultrs",
  "weebo-kit-adapters",
- "weebo-kit-api",
  "wiremock",
 ]
 
@@ -3626,11 +3623,6 @@ name = "testkit"
 version = "0.2.0"
 dependencies = [
  "application",
- "async-trait",
- "kube",
- "serde",
- "tokio",
- "weebo-kit-api",
  "weebo-kit-testkit",
 ]
 
