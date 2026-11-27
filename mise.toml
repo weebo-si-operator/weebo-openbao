@@ -11,8 +11,8 @@ trivy = "latest"
 # envtest (crates/testkit): Go for its build-time bindings, and the real
 # control-plane binaries it starts
 go = "latest"
-etcd = "3.5.32"
-"aqua:kubernetes/kubernetes/kube-apiserver" = "1.36.2"
+etcd = "3.7.4"
+"aqua:kubernetes/kubernetes/kube-apiserver" = "1.37.3"
 # CI / container / chart linting
 actionlint = "latest"
 # actionlint shells out to shellcheck for every `run:` script
