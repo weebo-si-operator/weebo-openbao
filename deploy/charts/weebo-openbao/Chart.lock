@@ -1,6 +1,6 @@
 dependencies:
 - name: weebo-operator-lib
   repository: oci://ghcr.io/weebo-si-operator/charts
-  version: 0.32.0
-digest: sha256:74b6c1a95c41c5e8c5b5db629ffbc03c168660d2ad072bac77b852636a0aad07
-generated: "2026-11-14T11:10:00.411243954+01:00"
+  version: 0.33.0
+digest: sha256:c0cca0b981d0be821d320556c255c94443336ee25f8afc953480e35540301a9a
+generated: "2026-11-27T18:06:37.162696239+01:00"
