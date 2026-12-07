@@ -2,6 +2,17 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.2.1](https://github.com/weebo-si-operator/weebo-openbao/compare/313e59b02e8e67f14d08a8a74cb13d877f414b16..v0.2.1) - 2026-12-07
+#### Build system
+- (**deps**) move to weebo-operator-kit v0.38.0 - ([649ccb6](https://github.com/weebo-si-operator/weebo-openbao/commit/649ccb6dec007204797d67ee15b180bba2aa90f6)) - Max Batleforc, Claude Opus 5.5
+#### Miscellaneous Chores
+- (**deps**) weebo-operator-kit v0.34.0 (allow-list patterns per dimension) - ([7a5a247](https://github.com/weebo-si-operator/weebo-openbao/commit/7a5a247be6963dc5c4129dba16acc2028e339893)) - Max Batleforc, Claude Fable 5.2
+- (**deps**) drop unused dependencies, clear cargo warnings - ([02202b9](https://github.com/weebo-si-operator/weebo-openbao/commit/02202b94c0c3d5900d1afc73990aef3385f5cde0)) - Max Batleforc, Claude Opus 5.5
+- (**deps**) weebo-operator-kit v0.33.0 (kube 5, k8s-openapi 0.29) - ([a0ffe81](https://github.com/weebo-si-operator/weebo-openbao/commit/a0ffe81147910a8dbd35ed7459f61fd6ebafe864)) - Max Batleforc, Claude Opus 5.5
+- (**deps**) mise upgrade - ([313e59b](https://github.com/weebo-si-operator/weebo-openbao/commit/313e59b02e8e67f14d08a8a74cb13d877f414b16)) - Max Batleforc, Claude Opus 5.5
+
+- - -
+
 ## [v0.2.0](https://github.com/weebo-si-operator/weebo-openbao/compare/68c3e0c678f333b3479d393939076d520c669442..v0.2.0) - 2026-11-14
 #### Features
 - (**chart**) networkPolicy.kind CiliumNetworkPolicy (kit v0.32.0) - ([2c0b071](https://github.com/weebo-si-operator/weebo-openbao/commit/2c0b07185bcaef9c96d547b28b78af5d021dc33a)) - Max Batleforc, Claude Opus 5.5
