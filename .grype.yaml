@@ -1,25 +1,22 @@
 # Accepted findings of the publish workflow's image scan (Grype), each
 # scoped and justified. Package names are regular expressions.
 ignore:
-  # CVE-2026-95619, the GCC runtime (libgcc, libstdc++) of Red Hat
-  # Hummingbird's core runtime: no fix shipped yet. Accepted on 2026-10-13
-  # for the main image; the `-static` image carries no GCC runtime. Drop
-  # these once Red Hat ships the fix.
-  - vulnerability: CVE-2026-95619
+  # glibc 2.43-9.8.hum1 of Red Hat Hummingbird's core runtime: no fix
+  # shipped yet, and the latest hi/core-runtime digest carries this build
+  # (checked on 2026-12-14 with Grype 0.120.1). Accepted on 2026-12-14 for
+  # the main image; the `-static` image carries no glibc. Expires on
+  # 2027-01-13: drop each once Red Hat ships the fix, or re-justify it then.
+  #
+  # CVE-2026-146837: catopen loads a message catalog from a path set in
+  # LANG. The base image sets LANG=C.UTF-8; changing it takes the right to
+  # edit the operator's Deployment.
+  - vulnerability: CVE-2026-146837
     package:
-      name: '^libgcc$'
+      name: '^glibc(-common|-minimal-langpack)?$'
       type: rpm
-  - vulnerability: CVE-2026-95619
-    package:
-      name: '^libstdc\+\+$'
-      type: rpm
-  # CVE-2026-84243, glibc 2.43-9.2.hum1 of Red Hat Hummingbird's core
-  # runtime: no fix shipped yet, and the latest hi/core-runtime digest
-  # carries the same build (checked on 2026-11-06 with Grype 0.120.1; EPSS
-  # 0.3 %). Accepted on 2026-11-06 for the main image; the `-static` image
-  # carries no glibc. Expires on 2026-12-06: drop it once Red Hat ships the
-  # fix, or re-justify it then.
-  - vulnerability: CVE-2026-84243
+  # CVE-2026-146838: buffer overflow converting to CP1255, the character
+  # set of the yi_US locale only, which the operator does not use.
+  - vulnerability: CVE-2026-146838
     package:
       name: '^glibc(-common|-minimal-langpack)?$'
       type: rpm
