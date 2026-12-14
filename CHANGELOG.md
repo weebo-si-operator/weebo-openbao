@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.2.2](https://github.com/weebo-si-operator/weebo-openbao/compare/75727805f57e4ab02cc3088a399a3525ee0161c2..v0.2.2) - 2026-12-14
+#### Bug Fixes
+- (**image**) core-runtime of 2026-12-14, glibc findings accepted - ([ea68b03](https://github.com/weebo-si-operator/weebo-openbao/commit/ea68b030909796e1a4420fca7131668dbcbc29d6)) - Max Batleforc, Claude Opus 5.5
+- (**image**) core-runtime of 2026-12-02 (pam-libs CVE-2026-137898) - ([7572780](https://github.com/weebo-si-operator/weebo-openbao/commit/75727805f57e4ab02cc3088a399a3525ee0161c2)) - Max Batleforc, Claude Opus 5.5
+
+- - -
+
 ## [v0.2.1](https://github.com/weebo-si-operator/weebo-openbao/compare/313e59b02e8e67f14d08a8a74cb13d877f414b16..v0.2.1) - 2026-12-07
 #### Build system
 - (**deps**) move to weebo-operator-kit v0.38.0 - ([649ccb6](https://github.com/weebo-si-operator/weebo-openbao/commit/649ccb6dec007204797d67ee15b180bba2aa90f6)) - Max Batleforc, Claude Opus 5.5
